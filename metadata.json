@@ -1,0 +1,8 @@
+{
+  "name": "CLAWDUBAI",
+  "description": "Hire AI Employees for your Dubai business—multilingual, compliant, and working 24/7. Specialized in Gulf dialects and local regulations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
